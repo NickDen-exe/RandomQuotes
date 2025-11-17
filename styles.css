@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.container {
+  background-color: lightsteelblue;
+  padding: 20px 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+#quote {
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #333;
+  font-style: italic; /* Курсив по умолчанию */
+}
+
+#quote em {
+  font-style: italic; /* Сохраняет наклон только для текста цитаты */
+  color: #222;
+}
+
+#quote::after {
+  content: "";
+  display: block;
+  margin-top: 5px;
+}
+
+#generate-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s; /* плавность */
+}
+
+#generate-btn:hover {
+  background-color: #45a049;
+}
+
+#generate-btn:active {
+  background-color: #3e8e41; /* чуть темнее */
+  transform: scale(0.97); /* немного “вдавливается” */
+}
